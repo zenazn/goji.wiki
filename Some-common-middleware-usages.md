@@ -1,6 +1,8 @@
-## https://github.com/unrolled/secure
+## Secure
 
 Go middleware that implements a few quick security wins.
+
+https://github.com/unrolled/secure
 
 secureMiddleware := secure.New(secure.Options{
 	AllowedHosts:          []string{"127.0.0.1", "ssl.example.com"},
