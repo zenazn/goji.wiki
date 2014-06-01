@@ -4,6 +4,7 @@ Go middleware that implements a few quick security wins.
 
 https://github.com/unrolled/secure
 
+```go
 secureMiddleware := secure.New(secure.Options{
 	AllowedHosts:          []string{"127.0.0.1", "ssl.example.com"},
 	SSLRedirect:           true,
@@ -19,3 +20,4 @@ secureMiddleware := secure.New(secure.Options{
 })
 	
 goji.Use(secureMiddleware.Handler)
+```
