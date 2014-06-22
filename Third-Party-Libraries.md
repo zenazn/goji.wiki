@@ -1,0 +1,7 @@
+Goji is already compatible with a great many third-party libraries that are themselves compatible with `net/http`, however some library authors have gone out of their way to include Goji compatibility specifically, perhaps by integrating more tightly with Goji's `web.C` or by providing a custom pattern type. A few such libraries are listed below:
+
+* [HTTP Authentication Middleware](https://github.com/goji/httpauth)
+
+--- 
+
+If you'd like to develop a library or integration for Goji and would like an ever-so-slightly blessed repository to put your work in, send [Carl](https://github.com/zenazn) an email—ideally with some kind of design document or code or other "proof of work"—and he can create you a repository in the official [Goji contrib organization](https://github.com/goji).
