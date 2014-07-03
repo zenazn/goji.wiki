@@ -3,6 +3,7 @@ Goji is already compatible with a great many third-party libraries that are them
 * [HTTP Authentication Middleware](https://github.com/goji/httpauth)
 * [Middleware to set a few common security options](https://github.com/unrolled/secure)
 * [Example Gzip Middleware](https://github.com/elcct/defaultproject/blob/master/system/gzip.go)
+* [Gzip Middleware package](https://github.com/lidashuang/goji_gzip)
 
 --- 
 
