@@ -6,6 +6,7 @@ Goji is already compatible with a great many third-party libraries that are them
 * [Gzip Middleware package](https://github.com/lidashuang/goji_gzip)
 * [nosurf](https://github.com/justinas/nosurf) (CSRF Protection) that has a [simple example on using it with Goji](https://github.com/justinas/nosurf/blob/master/examples/goji.go).
 * [gorilla/handlers](https://github.com/gorilla/handlers) — a small collection of logging and gzip middleware.
+* [keengo](https://github.com/philpearl/keengo) - a middleware that logs requests/responses to keen.io.
 
 --- 
 
