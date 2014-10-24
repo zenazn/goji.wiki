@@ -8,7 +8,7 @@ Goji is already compatible with a great many third-party libraries that are them
 * [gorilla/handlers](https://github.com/gorilla/handlers) — a small collection of logging and gzip middleware.
 * [keengo](https://github.com/philpearl/keengo) - a middleware that logs requests/responses to keen.io.
 * [context](https://github.com/goji/context) — a middleware that integrates Goji with `go.net`'s [`context.Context`](http://blog.golang.org/context)
-* [tt_goji_middleware](https://github.com/philpearl/tt_goji_middleware) - a collection of middleware including rate limiting via redis, logging, reporting errors to sentry, and, because everyone does it, gzip.
+* [tt_goji_middleware](https://github.com/philpearl/tt_goji_middleware) - a collection of middleware including rate limiting via redis, sessions, logging, reporting errors to sentry, and, because everyone does it, gzip.
 
 --- 
 
