@@ -9,6 +9,7 @@ Goji is already compatible with a great many third-party libraries that are them
 * [keengo](https://github.com/philpearl/keengo) - a middleware that logs requests/responses to keen.io.
 * [context](https://github.com/goji/context) — a middleware that integrates Goji with `go.net`'s [`context.Context`](http://blog.golang.org/context)
 * [tt_goji_middleware](https://github.com/philpearl/tt_goji_middleware) - a collection of middleware including rate limiting via redis, sessions, logging, reporting errors to sentry, and, because everyone does it, gzip.
+* [tt_goji_oauth](https://github.com/philpearl/tt_goji_oauth) - add login with OAUTH to your Goji app - currently "login with Github" only.
 * [cors](https://github.com/rs/cors) - a simple middleware to add CORS support to you API with a simple [Goji integration example](https://github.com/rs/cors/blob/master/examples/goji/server.go).
 
 --- 
