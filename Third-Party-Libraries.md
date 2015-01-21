@@ -12,7 +12,7 @@ Goji is already compatible with a great many third-party libraries that are them
 * [tt_goji_oauth](https://github.com/philpearl/tt_goji_oauth) - add login with OAUTH to your Goji app - currently "login with Github" only.
 * [cors](https://github.com/rs/cors) - a simple middleware to add CORS support to you API with a simple [Goji integration example](https://github.com/rs/cors/blob/master/examples/goji/server.go).
 * [cji](https://github.com/pressly/cji) - an inline middleware chain for Goji web apps.
-* [reverse](https://github.com/alehano/reverse) - url reverse package
+* [reverse](https://github.com/alehano/reverse) - URL reverse package.
 
 --- 
 
