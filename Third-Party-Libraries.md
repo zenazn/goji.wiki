@@ -13,7 +13,7 @@ Goji is already compatible with a great many third-party libraries that are them
 * [cors](https://github.com/rs/cors) - a simple middleware to add CORS support to you API with a simple [Goji integration example](https://github.com/rs/cors/blob/master/examples/goji/server.go).
 * [cji](https://github.com/pressly/cji) - an inline middleware chain for Goji web apps.
 * [reverse](https://github.com/alehano/reverse) - URL reverse package.
-
+* [balaur](https://github.com/sendyhalim/balaur) - An app container for goji (manage independent mini apps)
 --- 
 
 If you'd like to develop a library or integration for Goji and would like an ever-so-slightly blessed repository to put your work in, send [Carl](https://github.com/zenazn) an email—ideally with some kind of design document or code or other "proof of work"—and he can create you a repository in the official [Goji contrib organization](https://github.com/goji).
