@@ -14,7 +14,7 @@ Goji is already compatible with a great many third-party libraries that are them
 * [cji](https://github.com/pressly/cji) - an inline middleware chain for Goji web apps.
 * [reverse](https://github.com/alehano/reverse) - URL reverse package.
 * [balaur](https://github.com/sendyhalim/balaur) - An app container for goji (manage independent mini apps)
-
+* [sessions](https://github.com/ymichael/sessions) - Simple server-side sessions for Goji
 
 --- 
 
