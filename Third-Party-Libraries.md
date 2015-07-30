@@ -1,6 +1,7 @@
 Goji is already compatible with a great many third-party libraries that are themselves compatible with `net/http`, however some library authors have gone out of their way to include Goji compatibility specifically, perhaps by integrating more tightly with Goji's `web.C` or by providing a custom pattern type. A few such libraries are listed below:
 
-* [HTTP Authentication Middleware](https://github.com/goji/httpauth)
+* [httpauth](https://github.com/goji/httpauth) – HTTP Basic Authentication middleware for Go web services. Compatible with Goji, Gorilla, Gin & net/http (amongst many others).
+* [goji/csrf](https://github.com/goji/csrf) – Cross Site Forgery Protection (CSRF) middleware for Goji with signed cookies. Leverages Goji's `web.C` request context and avoids a global map.
 * [Middleware to set a few common security options](https://github.com/unrolled/secure)
 * [Example Gzip Middleware](https://github.com/elcct/defaultproject/blob/master/system/gzip.go)
 * [Gzip Middleware package](https://github.com/lidashuang/goji_gzip)
