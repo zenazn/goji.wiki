@@ -19,6 +19,7 @@ Goji is already compatible with a great many third-party libraries that are them
 * [Minify middleware](https://github.com/jeevatkm/middleware) - HTML, Inline CSS & JS minification [simple example on using it with Goji](https://github.com/jeevatkm/middleware/blob/master/examples/goji.go)
 * [recover](https://github.com/dre1080/recover) - HTTP recovery middleware
 * [deferpanic middleware](https://github.com/deferpanic/deferclient) - DeferPanic middlware with an [example](https://deferpanic.com/help/exception-handling/goji)
+* [negotiator](https://github.com/jchannon/negotiator) - HTTP Content Negotiation
 
 --- 
 
