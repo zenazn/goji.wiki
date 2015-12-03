@@ -20,6 +20,7 @@ Goji is already compatible with a great many third-party libraries that are them
 * [recover](https://github.com/dre1080/recover) - HTTP recovery middleware
 * [deferpanic middleware](https://github.com/deferpanic/deferclient) - DeferPanic middlware with an [example](https://deferpanic.com/help/exception-handling/goji)
 * [negotiator](https://github.com/jchannon/negotiator) - HTTP Content Negotiation
+* [permissions2](https://github.com/xyproto/permissions2) - Handle users, login states and permissions
 
 --- 
 
